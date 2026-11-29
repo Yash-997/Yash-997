@@ -71,18 +71,6 @@ public class YashDabhade {
 - 🔐 Secured with **Spring Security + JWT**, returning standardized HTTP 429 responses
 - 🎛️ **Dynamic policy management APIs** persisted in PostgreSQL
 
-<details>
-<summary><b>📂 More Projects</b></summary>
-<br/>
-
-| Project | Description |
-|---|---|
-| [Placement Tracker API](https://github.com/Yash-997/placement-tracker-api) | Campus job application tracking with role-based access and a status workflow |
-| [Role-Based Authentication](https://github.com/Yash-997/role-based-authentication) | Role-based authentication using Spring Security |
-| [Weather API](https://github.com/Yash-997/weather-api) | Spring Boot REST API returning structured weather data for a city |
-
-</details>
-
 ---
 
 ### 🛠️ Tech Stack  
